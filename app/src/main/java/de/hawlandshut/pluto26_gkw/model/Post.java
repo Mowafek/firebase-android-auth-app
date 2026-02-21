@@ -11,6 +11,9 @@ public class Post {
     public Date createdAt;
     public String firestoreKey;
     public HashMap sys;
+    public Post() {
+        // Required for Firestore
+    }
 
     public Post(String uid,
                 String email,

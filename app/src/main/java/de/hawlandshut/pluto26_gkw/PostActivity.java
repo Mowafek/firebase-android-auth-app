@@ -43,7 +43,6 @@ public class PostActivity extends AppCompatActivity
            doPost();
         }
     }
-
     private void doPost() {
         Toast.makeText(getApplicationContext(), "Pressed Post", Toast.LENGTH_LONG).show();
     }
